@@ -213,11 +213,11 @@ To add a new theme, object type or mood, edit `src/vocab.py` — never hardcode 
 | 1 | Repo scaffold, scene schema, prompt decomposition | ✅ Done |
 | 2 | Asset library curation + retrieval index | ✅ Done |
 | 3 | Terrain generation + procedural layout engine | ✅ Done |
-| 4 | Playtest agent + gameplay-flow scoring *(novelty)* | ⬜ |
-| 5 | Unity integration: collision, navmesh, import | ⬜ |
-| 6 | Lighting/atmosphere + scene export | ✅ Done (early) |
-| 7 | Preview UI + iterative refinement | ⬜ |
-| 8 | Evaluation metrics + final report | ⬜ |
+| 4 | Playtest agent + gameplay-flow scoring | ✅ Done |
+| 5 | Unity integration: collision, navmesh, import | ✅ Done |
+| 6 | Lighting/atmosphere + scene export | ✅ Done |
+| 7 | Preview UI + iterative refinement | ✅ Done |
+| 8 | Evaluation metrics + final report | ✅ Done |
 
 ## Measured behaviour
 
